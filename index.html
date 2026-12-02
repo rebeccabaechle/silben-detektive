@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silben-Detektive</title>
+<meta name="description" content="Lernspiel für Kinder: Welche Vorsilbe passt in die Lücke?">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%94%8D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span aria-hidden="true">🔍</span> Silben-Detektive</div>
+    <button class="icon" id="soundBtn" type="button" aria-pressed="true">🔔 Töne an</button>
+  </header>
+
+  <main>
+    <section id="start" class="card">
+      <div class="hero" aria-hidden="true">🕵️</div>
+      <h1>Silben-Detektive</h1>
+      <p class="intro" id="introText">Lies den Satz. Welche Vorsilbe passt in die Lücke? Tippe auf die richtige Silbe.</p>
+      <button class="read speak" id="readIntro" type="button">🔊 Vorlesen</button>
+      <p class="choose">Wähle deine Stufe:</p>
+      <div class="levels" id="levels"></div>
+    </section>
+
+    <section id="play" hidden>
+      <div class="top">
+        <span id="progress">Satz 1 von 10</span>
+        <span id="points">Punkte: 0</span>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <div class="card" style="margin-top:12px">
+        <div class="pic" id="pic" aria-hidden="true"></div>
+        <p class="sentence" id="sentence"></p>
+        <div class="center"><button class="read speak" id="readSentence" type="button">🔊 Satz vorlesen</button></div>
+        <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+        <div class="opts" id="opts"></div>
+        <button class="big" id="nextBtn" type="button" hidden>Weiter ➜</button>
+      </div>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <div class="stars" id="stars" role="img"></div>
+      <p class="lvlname" id="lvlname"></p>
+      <p class="score" id="score"></p>
+      <p class="praise" id="praise"></p>
+      <div class="practice" id="practice"></div>
+      <div class="btns">
+        <button class="big" id="nextLvlBtn" type="button" hidden>Nächste Stufe ➜</button>
+        <button class="big" id="againBtn" type="button">Nochmals spielen ↻</button>
+        <button class="big second" id="menuBtn" type="button">Andere Stufe wählen</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

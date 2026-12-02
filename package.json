@@ -1,0 +1,12 @@
+{
+  "name": "silben-detektive",
+  "version": "1.0.0",
+  "description": "Lernspiel für Kinder: Welche Vorsilbe passt in die Lücke?",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/*.test.js"
+  },
+  "license": "MIT"
+}
